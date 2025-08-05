@@ -1,0 +1,1 @@
+autocmd BufRead,BufNewFile *.ipdl set filetype=ipdl
